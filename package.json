@@ -4,23 +4,48 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "worker": "npx tsx scripts/run-worker.ts",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "postinstall": "node scripts/generate-icons.mjs 2>/dev/null || true"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "@supabase/ssr": "^0.9.0",
+    "@supabase/supabase-js": "^2.99.1",
+    "@tailwindcss/typography": "^0.5.19",
+    "bullmq": "^5.71.0",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.1.0",
+    "groq-sdk": "^1.1.1",
+    "idb": "^8.0.3",
+    "ioredis": "^5.10.0",
+    "mammoth": "^1.12.0",
+    "next": "14.2.35",
+    "next-pwa": "^5.6.0",
+    "pdf-parse": "^2.4.5",
     "react": "^18",
     "react-dom": "^18",
-    "next": "14.2.35"
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "resend": "^6.9.3",
+    "tailwind-merge": "^3.5.0",
+    "tesseract.js": "^7.0.0",
+    "web-push": "^3.6.7"
   },
   "devDependencies": {
-    "typescript": "^5",
     "@types/node": "^20",
+    "@types/pdf-parse": "^1.1.5",
     "@types/react": "^18",
     "@types/react-dom": "^18",
-    "postcss": "^8",
-    "tailwindcss": "^3.4.1",
+    "@types/web-push": "^3.6.4",
     "eslint": "^8",
-    "eslint-config-next": "14.2.35"
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8",
+    "sharp": "^0.34.5",
+    "tailwindcss": "^3.4.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5"
   }
 }
